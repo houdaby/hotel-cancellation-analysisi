@@ -65,12 +65,12 @@ L'annulation n'est pas aléatoire : elle augmente avec le délai de réservation
 
 ## Contenu du dépôt
 
-- `notebooks/` : notebook d'analyse
-- `data/` : jeu de données
-- `reports/` : rapport PDF et présentation
+- `analyse_annulations.ipynb` : notebook d'analyse
+- `Presentation_Groupe10_Hotel (1).pptx` : présentation
 - `docs/` : documentation fonctionnelle et technique
 - `requirements.txt` : bibliothèques nécessaires
 
+Le jeu de données `hotel_bookings.csv` est disponible sur Kaggle (Hotel Booking Demand).
 ## Exécution
 
 ```bash
